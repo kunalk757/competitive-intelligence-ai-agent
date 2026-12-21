@@ -29,7 +29,7 @@ The **Competitive Intelligence AI Agent** provides an autonomous multi-agent pla
 - **Shruti Mandhane** — Team Member
 - **Shreya Karhekar** — Team Member
 - **Rohit Vinchu** — Backend / AI Agent
-- **Kunal Kasar** — Frontend / Full-Stack
+- **Kunal Kasar** — Frontend / Backend / Full-Stack
 
 ---
 
