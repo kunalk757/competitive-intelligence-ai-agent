@@ -23,3 +23,4 @@ The **Competitive Intelligence AI Agent** provides an autonomous multi-agent pla
 5. **Synthesizes Executive Reports**: Generates structured markdown intelligence reports with citations, verified metrics, and hypothesis evaluations.
 
 ---
+
